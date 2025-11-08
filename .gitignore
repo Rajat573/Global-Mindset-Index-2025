@@ -1,2 +1,5 @@
 training.1600000.processed.noemoticon.csv
 data/raw/* # optional: ignore a raw data folder
+.DS_Store
+training.1600000.processed.noemoticon.csv
+data/raw/*
